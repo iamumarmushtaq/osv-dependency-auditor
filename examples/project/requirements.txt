@@ -1,0 +1,5 @@
+# Runtime dependencies (fictional packages used for the demo)
+-r requirements-base.txt
+acme-templating==2.1.0
+Acme_HTTP[socks]==1.4.0rc1 ; python_version >= "3.10"
+requests>=2.31

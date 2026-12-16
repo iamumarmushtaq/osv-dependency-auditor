@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.6.0",
+  "id": "DEMO-PY-2026-0002",
+  "modified": "2026-11-20T00:00:00Z",
+  "published": "2026-11-01T00:00:00Z",
+  "aliases": [],
+  "summary": "Proxy credentials logged at debug level",
+  "details": "Demo fixture. Proxy-Authorization headers are written to debug logs.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "acme-http"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0"
+            },
+            {
+              "fixed": "1.4.0"
+            },
+            {
+              "introduced": "2.0.0"
+            },
+            {
+              "fixed": "2.0.2"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://example.com/advisories/DEMO-PY-2026-0002"
+    }
+  ],
+  "database_specific": {
+    "severity": "MODERATE"
+  }
+}

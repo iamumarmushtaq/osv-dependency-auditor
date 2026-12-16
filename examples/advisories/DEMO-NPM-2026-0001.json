@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.6.0",
+  "id": "DEMO-NPM-2026-0001",
+  "modified": "2026-11-20T00:00:00Z",
+  "published": "2026-11-01T00:00:00Z",
+  "aliases": [],
+  "summary": "Prototype pollution in deep merge",
+  "details": "Demo fixture. Merging attacker-controlled JSON can set Object.prototype properties.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "proto-merge"
+      },
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "0"
+            },
+            {
+              "fixed": "1.2.6"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://example.com/advisories/DEMO-NPM-2026-0001"
+    }
+  ],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ]
+}

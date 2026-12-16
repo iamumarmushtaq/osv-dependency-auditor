@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.6.0",
+  "id": "DEMO-PY-2026-0003",
+  "modified": "2026-11-20T00:00:00Z",
+  "published": "2026-11-01T00:00:00Z",
+  "aliases": [],
+  "summary": "Old releases accept unsigned tokens",
+  "details": "Demo fixture. Only releases up to 2.9.9 are affected.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "PyPI",
+        "name": "safe-lib"
+      },
+      "ranges": [
+        {
+          "type": "ECOSYSTEM",
+          "events": [
+            {
+              "introduced": "1.0"
+            },
+            {
+              "last_affected": "2.9.9"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://example.com/advisories/DEMO-PY-2026-0003"
+    }
+  ],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N"
+    }
+  ]
+}

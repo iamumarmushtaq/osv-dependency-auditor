@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.6.0",
+  "id": "DEMO-NPM-2026-0003",
+  "modified": "2026-11-20T00:00:00Z",
+  "published": "2026-11-01T00:00:00Z",
+  "aliases": [],
+  "summary": "Log injection through unescaped newlines in pre-release builds",
+  "details": "Demo fixture. Pre-releases of 2.0.0 do not escape newlines.",
+  "affected": [
+    {
+      "package": {
+        "ecosystem": "npm",
+        "name": "@acme/logger"
+      },
+      "ranges": [
+        {
+          "type": "SEMVER",
+          "events": [
+            {
+              "introduced": "2.0.0-alpha.1"
+            },
+            {
+              "fixed": "2.0.0"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "WEB",
+      "url": "https://example.com/advisories/DEMO-NPM-2026-0003"
+    }
+  ],
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:L/AC:H/PR:H/UI:R/S:U/C:L/I:N/A:N"
+    }
+  ]
+}
